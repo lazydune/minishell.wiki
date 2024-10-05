@@ -1,6 +1,6 @@
 # program
 
-![program](diagram/program.png)
+![program](https://github.com/user-attachments/assets/3692fe46-4ad5-4059-9514-a79683d7fcd0)
 
 ```
 program  ::= and_or?
@@ -8,7 +8,7 @@ program  ::= and_or?
 
 # and_or
 
-![and_or](diagram/and_or.png)
+![and_or](https://github.com/user-attachments/assets/f0f97df3-81e5-4466-9b2c-36bb6a94df89)
 
 ```
 and_or   ::= pipeline ( ( '&&' | '||' ) pipeline )*
@@ -21,7 +21,7 @@ referenced by:
 
 # pipeline
 
-![pipeline](diagram/pipeline.png)
+![pipeline](https://github.com/user-attachments/assets/521b7c26-2514-4733-ae4c-570f9dac6aca)
 
 ```
 pipeline ::= command ( '|' command )*
@@ -33,7 +33,7 @@ referenced by:
 
 # command
 
-![command](diagram/command.png)
+![command](https://github.com/user-attachments/assets/32afb44d-e05a-41c9-8d71-dad6cb32dcfc)
 
 ```
 command  ::= io_redirect+ phrase?
@@ -47,7 +47,7 @@ referenced by:
 
 # phrase
 
-![phrase](diagram/phrase.png)
+![phrase](https://github.com/user-attachments/assets/fa3048f1-5fdf-413c-a850-e97866549754)
 
 ```
 phrase   ::= 'WORD' ( io_redirect | 'WORD' )*
@@ -59,7 +59,7 @@ referenced by:
 
 # io_redirect
 
-![io_redirect](diagram/io_redirect.png)
+![io_redirect](https://github.com/user-attachments/assets/3ee21b36-9f11-4e1e-bd50-cba778a2c604)
 
 ```
 io_redirect
@@ -73,7 +73,7 @@ referenced by:
 
 # program_extended
 
-![program_extended](diagram/program_extended.png)
+![program_extended](https://github.com/user-attachments/assets/43a76fad-a299-4652-b4f3-413c65118862)
 
 ```
 program_extended
