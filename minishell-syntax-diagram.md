@@ -72,6 +72,7 @@ referenced by:
 * [phrase](#phrase)
 
 # program_extended
+バッカスナウア記法は再帰的に定義できる点が便利ですが、少し理解しにくいと感じたので一部展開した全体像も上げておきます。
 
 ![program_extended](https://github.com/user-attachments/assets/ba57b05c-ad25-43c0-a6b0-a9eabfe630fe)
 
@@ -81,6 +82,7 @@ program_extended
 ```
 
 # Raw data
+Referenceにも書いてある[このリンク](https://www.bottlecaps.de/rr/ui)に以下のコードをコピペすると上記の画像を生成することができます。
 <details><summary>code</summary>
 <div>
 
