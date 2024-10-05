@@ -1,6 +1,5 @@
 # program
 
-![program](https://github.com/user-attachments/assets/3692fe46-4ad5-4059-9514-a79683d7fcd0)
 ![program](https://github.com/user-attachments/assets/6a88ddb1-ad2a-4b60-ad20-1e12a2a08d46)
 
 ```
@@ -9,7 +8,7 @@ program  ::= and_or?
 
 # and_or
 
-![and_or](https://github.com/user-attachments/assets/f0f97df3-81e5-4466-9b2c-36bb6a94df89)
+![and_or](https://github.com/user-attachments/assets/7b9671bc-3e71-4e55-b7e2-19efac16e611)
 
 ```
 and_or   ::= pipeline ( ( '&&' | '||' ) pipeline )*
@@ -22,7 +21,7 @@ referenced by:
 
 # pipeline
 
-![pipeline](https://github.com/user-attachments/assets/521b7c26-2514-4733-ae4c-570f9dac6aca)
+![pipeline](https://github.com/user-attachments/assets/d0f3ec72-5f94-4ae1-bb30-d72b6763f665)
 
 ```
 pipeline ::= command ( '|' command )*
@@ -34,7 +33,7 @@ referenced by:
 
 # command
 
-![command](https://github.com/user-attachments/assets/32afb44d-e05a-41c9-8d71-dad6cb32dcfc)
+![command](https://github.com/user-attachments/assets/f796b83b-f2bb-4393-a427-28a97b47e23d)
 
 ```
 command  ::= io_redirect+ phrase?
@@ -48,7 +47,7 @@ referenced by:
 
 # phrase
 
-![phrase](https://github.com/user-attachments/assets/fa3048f1-5fdf-413c-a850-e97866549754)
+![phrase](https://github.com/user-attachments/assets/c6d3f11a-9706-47cc-a04d-15740dbf5852)
 
 ```
 phrase   ::= 'WORD' ( io_redirect | 'WORD' )*
@@ -60,7 +59,7 @@ referenced by:
 
 # io_redirect
 
-![io_redirect](https://github.com/user-attachments/assets/3ee21b36-9f11-4e1e-bd50-cba778a2c604)
+![io_redirect](https://github.com/user-attachments/assets/1410a515-0f00-4920-ae9b-efaa2402db41)
 
 ```
 io_redirect
@@ -74,7 +73,7 @@ referenced by:
 
 # program_extended
 
-![program_extended](https://github.com/user-attachments/assets/43a76fad-a299-4652-b4f3-413c65118862)
+![program_extended](https://github.com/user-attachments/assets/ba57b05c-ad25-43c0-a6b0-a9eabfe630fe)
 
 ```
 program_extended
