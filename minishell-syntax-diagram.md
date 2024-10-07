@@ -33,29 +33,16 @@ referenced by:
 
 # command
 
-![command](https://github.com/user-attachments/assets/f796b83b-f2bb-4393-a427-28a97b47e23d)
+![command](https://github.com/user-attachments/assets/f86725c0-c7b1-4ac1-afb9-33859841d029)
 
 ```
-command  ::= io_redirect+ phrase?
-           | phrase
+command  ::= ( io_redirect | 'WORD' )+
            | '(' and_or ')' io_redirect*
 ```
 
 referenced by:
 
 * [pipeline](#pipeline)
-
-# phrase
-
-![phrase](https://github.com/user-attachments/assets/c6d3f11a-9706-47cc-a04d-15740dbf5852)
-
-```
-phrase   ::= 'WORD' ( io_redirect | 'WORD' )*
-```
-
-referenced by:
-
-* [command](#command)
 
 # io_redirect
 
@@ -71,16 +58,6 @@ referenced by:
 * [command](#command)
 * [phrase](#phrase)
 
-# program_extended
-バッカスナウア記法は再帰的に定義できる点が便利ですが、少し理解しにくいと感じたので一部展開した全体像も上げておきます。
-
-![program_extended](https://github.com/user-attachments/assets/ba57b05c-ad25-43c0-a6b0-a9eabfe630fe)
-
-```
-program_extended
-         ::= ( ( io_redirect+ ( 'WORD' ( io_redirect | 'WORD' )* )? | 'WORD' ( io_redirect | 'WORD' )* | '(' and_or ')' io_redirect* ) ( ( '|' | '&&' | '||' ) ( io_redirect+ ( 'WORD' ( io_redirect | 'WORD' )* )? | 'WORD' ( io_redirect | 'WORD' )* | '(' and_or ')' io_redirect* ) )* )?
-```
-
 # Raw data
 Referenceにも書いてある[このリンク](https://www.bottlecaps.de/rr/ui)に以下のコードをコピペすると上記の画像を生成することができます。
 <details><summary>code</summary>
@@ -95,34 +72,11 @@ pipeline ::= ( command ( '|' command )* )
 
 command ::=
 (
-    io_redirect+
-    phrase?
-    | phrase
+    (io_redirect | 'WORD')+
     | ( '(' and_or ')' ) io_redirect+?
 )
 
-phrase ::= ( 'WORD' ( io_redirect | 'WORD' )* )
-
 io_redirect ::= ( ( '<' | '>' | '>>' | '<<' ) 'WORD' )
-
-program_extended ::=
-(
-    (
-        io_redirect+
-        ( 'WORD' ( io_redirect | 'WORD' )* )?
-        | ( 'WORD' ( io_redirect | 'WORD' )* )
-        | '(' and_or ')' io_redirect*
-    )
-    (
-        ( '|' | '&&' | '||' )
-        (
-            io_redirect+
-            ( 'WORD' ( io_redirect | 'WORD' )* )?
-            |  ('WORD' ( io_redirect | 'WORD' )* )
-            | '(' and_or ')' io_redirect*
-        )
-    )*
-)?
 ```
 
 </div>
