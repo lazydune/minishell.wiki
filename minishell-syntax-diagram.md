@@ -56,7 +56,6 @@ io_redirect
 referenced by:
 
 * [command](#command)
-* [phrase](#phrase)
 
 # Raw data
 Referenceにも書いてある[このリンク](https://www.bottlecaps.de/rr/ui)に以下のコードをコピペすると上記の画像を生成することができます。
