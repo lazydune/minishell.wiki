@@ -63,13 +63,13 @@ Referenceにも書いてある[このリンク](https://www.bottlecaps.de/rr/ui)
 ```
 program ::= and_or?
 
-and_or ::= ( pipeline ( ( '&&' | '||' ) pipeline )* )
+and_or ::= pipeline ( ( '&&' | '||' ) pipeline )*
 
-pipeline ::= ( command ( '|' command )* )
+pipeline ::= command ( '|' command )*
 
-command ::= (io_redirect | 'WORD')+ | '(' and_or ')' io_redirect+?
+command ::= ( io_redirect | 'WORD' )+ | '(' and_or ')' io_redirect*
 
-io_redirect ::= ( ( '<' | '>' | '>>' | '<<' ) 'WORD' )
+io_redirect ::= ( '<' | '>' | '>>' | '<<' ) 'WORD'
 ```
 
 </div>
