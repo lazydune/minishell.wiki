@@ -33,7 +33,7 @@ referenced by:
 
 # command
 
-![command](https://github.com/user-attachments/assets/d2078c5e-e505-47a9-8d2b-1345d74ba6e5)
+![command](https://github.com/user-attachments/assets/1e0dde65-f746-4abe-89db-37277709c71b)
 
 ```
 command ::= (io_redirect | 'WORD')+ | '(' and_or ')' io_redirect*
