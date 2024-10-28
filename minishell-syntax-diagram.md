@@ -17,7 +17,7 @@ and_or ::= pipeline ( ( '&&' | '||' ) pipeline )*
 referenced by:
 
 * [program](#program)
-* [subshell](#subshell)
+* [command](#command)
 
 # pipeline
 
@@ -36,24 +36,12 @@ referenced by:
 ![command](https://github.com/user-attachments/assets/d2078c5e-e505-47a9-8d2b-1345d74ba6e5)
 
 ```
-command ::= normal_command | subshell io_redirect*
+command ::= normal_command | '(' and_or ')' io_redirect*
 ```
 
 referenced by:
 
 * [pipeline](#pipeline)
-
-# subshell
-
-![subshell](https://github.com/user-attachments/assets/ad58d7f0-6f14-46fa-9b9c-d60f284c17cf)
-
-```
-subshell ::= '(' and_or ')'
-```
-
-referenced by:
-
-* [command](#command)
 
 # normal_command
 
